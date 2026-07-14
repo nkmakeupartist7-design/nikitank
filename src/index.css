@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@200;300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Montserrat", sans-serif;
+  
+  --color-nude-50: #FDFBF9;
+  --color-nude-100: #F7EBE6;
+  --color-nude-200: #EBD3C8;
+  --color-nude-300: #DFBAA9;
+  --color-nude-400: #C5A880;
+  --color-nude-800: #3D312C;
+  --color-nude-950: #211815;
+  --color-goldAccent: #C5A880;
+  --color-goldBright: #E5C158;
+}
+
+/* Base custom styles to align with premium look */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-nude-50);
+  color: var(--color-nude-800);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FDFBF9;
+}
+::-webkit-scrollbar-thumb {
+  background: #EBD3C8;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C5A880;
+}
+
+/* Luxury line accent under headings */
+.luxury-line::after {
+  content: '';
+  display: block;
+  width: 50px;
+  height: 1px;
+  background: #C5A880;
+  margin: 12px auto 0 auto;
+}

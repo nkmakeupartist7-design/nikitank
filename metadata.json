@@ -1,0 +1,6 @@
+{
+  "name": "NK Professional Makeup Artist",
+  "description": "Luxury bridal, engagement, party, reception, and photoshoot makeup services by Nikita. Premium home services across Karad, Satara, Pune, Sangli, Kolhapur, and Mumbai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
